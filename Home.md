@@ -10,10 +10,6 @@ The main menu will direct you to specific topics that will aid in data processin
 | **[[Creating stacks|Making a particle stack]]**    | **[[2D classification]]**             | **[[3D classification & refinement]]**         | **[[Analysis]]**
 | [[https://github.com/temproconsulting/Manual-processing/blob/master/wiki/layers-8x.png]] | [[https://github.com/temproconsulting/Manual-processing/blob/master/wiki/grid-three-up-8x.png]] | [[https://github.com/temproconsulting/Manual-processing/blob/master/wiki/aperture-8x.png]] | [[https://github.com/temproconsulting/Manual-processing/blob/master/wiki/graph-8x.png]]|
 
-## Questions or need help?
-
-Check out our [Issues] (https://github.com/temproconsulting/EM-processing-master/issues) page to post a question, comment, or start a discussion thread.
-
 ## Popular topics 
 * [[Background reading on electron microscopy & image analysis|Theoretical foundations for electron microscopy & image processing]]
 * [[Best practices in processing EM data]]
