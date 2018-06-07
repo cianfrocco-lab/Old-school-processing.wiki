@@ -2,17 +2,7 @@ Welcome to the old school electron microscopy **image processing wiki** an open 
 
 The main menu will direct you to specific topics that will aid in data processing, highlighting tools that can be transferred across EM processing packages. If you'd prefer to **use Relion exclusively**, make sure to check out the [[Relion processing workflow page| Using Relion for data processing]].
 
-## Main menu
-
-[[Getting started]]
-
-| [[Getting started]]    | [Image display](https://github.com/temproconsulting/Manual-processing/wiki/Opening-particle-stacks-and-images)           | [Picking particles](https://github.com/temproconsulting/Manual-processing/wiki/Manual-particle-picking)          |[CTF estimation](https://github.com/temproconsulting/Manual-processing/wiki/Estimating-the-CTF)
-|:---------:|:---------:|:---------:|:---------:|
-| [[https://github.com/temproconsulting/Manual-processing/blob/master/wiki/help.png]] | [[https://github.com/temproconsulting/Manual-processing/blob/master/wiki/grid-four-up-8x.png]] | [[https://github.com/temproconsulting/Manual-processing/blob/master/wiki/data-transfer-download-8x.png]] | [[https://github.com/temproconsulting/Manual-processing/blob/master/wiki/target-8x.png]]|
-| **[[Creating stacks|Making a particle stack]]**    | **[[2D classification]]**             | **[[3D classification & refinement]]**         | **[[Analysis]]**
-| [[https://github.com/temproconsulting/Manual-processing/blob/master/wiki/layers-8x.png]] | [[https://github.com/temproconsulting/Manual-processing/blob/master/wiki/grid-three-up-8x.png]] | [[https://github.com/temproconsulting/Manual-processing/blob/master/wiki/aperture-8x.png]] | [[https://github.com/temproconsulting/Manual-processing/blob/master/wiki/graph-8x.png]]|
-
-## Popular topics 
+## Workflows 
 * [[Best practices in processing EM data]]
 * [[Particle picking guidelines|Particle-picking-guidelines]]
 * [[Converting between file types]]
