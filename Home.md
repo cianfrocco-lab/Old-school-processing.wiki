@@ -4,6 +4,8 @@ The main menu will direct you to specific topics that will aid in data processin
 
 ## Main menu
 
+[[Getting started]]
+
 | [[Getting started]]    | [Image display](https://github.com/temproconsulting/Manual-processing/wiki/Opening-particle-stacks-and-images)           | [Picking particles](https://github.com/temproconsulting/Manual-processing/wiki/Manual-particle-picking)          |[CTF estimation](https://github.com/temproconsulting/Manual-processing/wiki/Estimating-the-CTF)
 |:---------:|:---------:|:---------:|:---------:|
 | [[https://github.com/temproconsulting/Manual-processing/blob/master/wiki/help.png]] | [[https://github.com/temproconsulting/Manual-processing/blob/master/wiki/grid-four-up-8x.png]] | [[https://github.com/temproconsulting/Manual-processing/blob/master/wiki/data-transfer-download-8x.png]] | [[https://github.com/temproconsulting/Manual-processing/blob/master/wiki/target-8x.png]]|
@@ -11,7 +13,6 @@ The main menu will direct you to specific topics that will aid in data processin
 | [[https://github.com/temproconsulting/Manual-processing/blob/master/wiki/layers-8x.png]] | [[https://github.com/temproconsulting/Manual-processing/blob/master/wiki/grid-three-up-8x.png]] | [[https://github.com/temproconsulting/Manual-processing/blob/master/wiki/aperture-8x.png]] | [[https://github.com/temproconsulting/Manual-processing/blob/master/wiki/graph-8x.png]]|
 
 ## Popular topics 
-* [[Background reading on electron microscopy & image analysis|Theoretical foundations for electron microscopy & image processing]]
 * [[Best practices in processing EM data]]
 * [[Particle picking guidelines|Particle-picking-guidelines]]
 * [[Converting between file types]]
