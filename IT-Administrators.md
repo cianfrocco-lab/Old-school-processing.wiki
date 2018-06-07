@@ -1,6 +1,6 @@
 [[Home]] > [[IT Administrators]]
 
-###Compatible linux operating systems
+### Compatible linux operating systems
 
 All major distributions of linux are compatible with EM processing:
 
@@ -11,7 +11,7 @@ All major distributions of linux are compatible with EM processing:
 
 NOTE: Many software packages below assume 64-bit OS
 
-###Software required on individual workstations
+### Software required on individual workstations
 
 * [[Relion (v1.3 or v1.4)|http://www2.mrc-lmb.cam.ac.uk/relion/index.php/Download_%26_install]]
 * [[EMAN (v1.9)|http://blake.bcm.edu/emanwiki/EMAN1]]
@@ -28,20 +28,20 @@ All of these packages are offered through the [[SBGrid consortium|https://sbgrid
 
 All software packages should be loaded simultanesouly into the user _$PATH_ and _$PYTHONPATH_. 
 
-###Software dependencies 
+### Software dependencies 
 
 * numpy: http://numpy.scipy.org
 * scipy: http://scipy.org
 * wxPython: http://www.wxpython.org
 * python imaging library (PIL): http://www.pythonware.com/products/pil
 
-###Software paths expected to be in users $PATH & $PYTHONPATH:
+### Software paths expected to be in users $PATH & $PYTHONPATH:
 
 * 'spider' and 'spidermp': Spider bin directories
 * 'chimera': UCSF Chimera
 * 'ApTiltPicker_import.py': ApTiltPicker_import.py
  * Requires python path to be set according to doc 'ApTiltPicker/docs/INSTALL.txt' 
 
-###Software required on computing clusters
-
+### Software required on computing clusters
+ 
 * [[Relion (v1.3 or v1.4)|http://www2.mrc-lmb.cam.ac.uk/relion/index.php/Download_%26_install]]
