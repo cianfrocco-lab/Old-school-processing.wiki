@@ -7,7 +7,6 @@ The main menu will direct you to specific topics that will aid in data processin
 
 ## Workflows 
 * [[Negative stain EM workflow]]
-* [[Using Relion for data processing]]
 * [[RCT/OTR overall workflow|RCT-OTR-overall-workflow]]
 
 
