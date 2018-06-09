@@ -1,13 +1,13 @@
 [[Home]] > [[Extracting particles | Making a particle stack]]
 
-##Extracting particles into a stack
+## Extracting particles into a stack
 
 When it comes to extracting particles into a stack of particles, there are two broad choices for the approach required in order to extract the particles: 
 
 1. [[Extracting particles outside of Relion]]
 1. [[Extracting particles using Relion]]
 
-###When should I use Relion for particle extraction? 
+### When should I use Relion for particle extraction? 
 
 In principle, you can use Relion for all types of data processing - ranging from negative stain to high-resolution cryo-EM. 
 
