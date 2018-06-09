@@ -1,6 +1,6 @@
 [[Home]] > [[Extracting particles | Making a particle stack]] > [[Extracting particles using Relion]]
 
-##Extracting particles using Relion
+## Extracting particles using Relion
 
 To read about the overall workflow for using Relion, see [[here|https://github.com/temproconsulting/EM-processing-master/wiki/Using-Relion-for-data-processing]]. 
 
@@ -8,7 +8,7 @@ To read about the overall workflow for using Relion, see [[here|https://github.c
 1. [[Launching & utilizing Relion's GUI|https://github.com/temproconsulting/EM-processing-master/wiki/Extracting-particles-using-Relion#launching--utilizing-relions-gui]]
 1. [[Executing particle extraction command|https://github.com/temproconsulting/EM-processing-master/wiki/Extracting-particles-using-Relion#executing-particle-extraction-command]]
 
-###Preparing inputs for Relion
+### Preparing inputs for Relion
 
 For CTF-corrected data analysis, Relion expects the following inputs: 
 * *_ctffind3.log* files for each micrograph (output by estimateCTF_CTFFIND3.py)
@@ -33,7 +33,7 @@ For instance, if you were going to extract particles using Relion with CTF corre
 ...
 </pre>
 
-###Launching & utilizing Relion's GUI
+### Launching & utilizing Relion's GUI
 
 Relion provides a GUI to guide users through the input options required for all steps. To launch the GUI and put it in the background, type: 
 
@@ -77,7 +77,7 @@ This will output a command like to the command line:
 <pre>*** The command is:
 `which relion_preprocess` --o particles --mic_star all_micrographs_ctf.star --coord_suffix .box --extract --extract_size 240 --scale 120 --norm --bg_radius 4 --white_dust 5 --black_dust 5 --invert_contrast </pre>
 
-###Executing particle extraction command
+### Executing particle extraction command
 
 With this command that was output by Relion, it is a good idea to record this command in a text file somewhere so t you remember what you did to extract your particles.
 
