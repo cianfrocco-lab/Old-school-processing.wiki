@@ -2,8 +2,8 @@
 
 ## Estimating the CTF
 
-* [[Estimating the CTF within untilted EM micrographs|https://github.com/temproconsulting/EM-processing-master/wiki/Estimating-the-CTF#estimating-the-ctf-within-untilted-em-micrographs ]]
-* [[Running CTFTILT on tilted micrographs|https://github.com/temproconsulting/EM-processing-master/wiki/Estimating-the-CTF#running-ctftilt-on-tilted-micrographs]]
+* [[Estimating the CTF within untilted EM micrographs|https://github.com/cianfrocco-lab/Old-school-processing/wiki/Estimating-the-CTF#estimating-the-ctf-within-untilted-em-micrographs ]]
+* [[Running CTFTILT on tilted micrographs|https://github.com/cianfrocco-lab/Old-school-processing/wiki/Estimating-the-CTF#running-ctftilt-on-tilted-micrographs]]
 
 ### Estimating the CTF within untilted EM micrographs
 
