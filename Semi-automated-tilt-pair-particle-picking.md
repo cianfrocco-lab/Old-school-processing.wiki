@@ -20,8 +20,6 @@ In order to use the _ApTiltPicker_import.py_ program, you will need to follow th
       1. [[Save matching particle picks & continue onto next micrograph|https://github.com/cianfrocco-lab/Old-school-processing/wiki/Semi-automated-tilt-pair-particle-picking#f-save-matching-particle-picks--continue-onto-next-micrograph]]
    * [[Troubleshooting|https://github.com/cianfrocco-lab/Old-school-processing/wiki/Semi-automated-tilt-pair-particle-picking#troubleshooting]]
 
-***
-
 ### 1. Pick particles and save them as .box files
 First, automatically pick particles from untilted AND tilted micrographs **separately**. This means that users will run Signature first on the untilted micrographs, THEN the tilted micrographs. The reason to pick untilted and tilted micrographs separately is that the cross-correlation threshold for specifying the 'selected' particle will be different for the untilted and tilted micrographs.
 
@@ -131,11 +129,11 @@ This will open a GUI for _each_ tilt pair of your dataset, one at a time. The GU
 * Both untilted and tilted micrographs side-by-side
 * You can adjust the magnification by clicking on the pull down window for each micrograph 
 
-[[https://github.com/cianfrocco-lab/Old-school-processing/blob/master/wiki/tiltpicker1.png]]
+[[https://github.com/cianfrocco-lab/Old-school-processing/blob/master/wiki_images/tiltpicker1.png]]
 
 To start processing this tilt pair, you first need to pick 5 - 10 particles mates so that the program can calculate an initial transformation matrix to relate the two images together. This means that you need to select identical particles from each micrograph: (show as red and blue circles below)
 
-[[https://github.com/cianfrocco-lab/Old-school-processing/blob/master/wiki/tiltpicker2.png]]
+[[https://github.com/cianfrocco-lab/Old-school-processing/blob/master/wiki_images/tiltpicker2.png]]
 
 NOTE: The more particle pairs, and the more widely distributed they are across the micrograph, the better the alignment and particle registration is for the tilt mate.
 
@@ -146,7 +144,7 @@ Now that you have selected 5 - 10 **known** pairs, the program will calculate an
 * In the next window, click 'Run'. 
 * You will see an angle appear in the window. This should be CLOSE to the actual tilt angle that you applied in the microscope. If it is WIDLY off, then you need to pick more particles more evenly distributed across the micrographs. This means that the program did not find a high-confidence solution to the matrix that relates the two micrographs together.
 
-[[https://github.com/cianfrocco-lab/Old-school-processing/blob/master/wiki/tiltpicker3.png]]
+[[https://github.com/cianfrocco-lab/Old-school-processing/blob/master/wiki_images/tiltpicker3.png]]
 
 ###### c. Refine the tilt angle (theta) as well as shifts and in-plane rotations
 
@@ -160,7 +158,7 @@ To do this:
 
 You will now see crosses appear within each particle. The centering of this cross relative to the circle defines the deviation measured by the RMSD. 
 
-[[https://github.com/cianfrocco-lab/Old-school-processing/blob/master/wiki/tiltpicker5.png]]
+[[https://github.com/cianfrocco-lab/Old-school-processing/blob/master/wiki_images/tiltpicker5.png]]
 
 ###### d. Import particle picks from automatic picking in Signature
 
@@ -171,7 +169,7 @@ To do this:
 * It will open a new window asking if it is OK to import _X_ number of tilt pair particles
 * Click 'Yes'
 
-[[https://github.com/temproconsulting/EM-processing-master/blob/master/wiki/tiltpicker6.png]]
+[[https://github.com/cianfrocco-lab/Old-school-processing/blob/master/wiki_images/tiltpicker6.png]]
 
 Now you SHOULD see all 'real' particles that you wanted to be picked, be displayed by red and blue circles between the untilted and tilted micrographs.
 
