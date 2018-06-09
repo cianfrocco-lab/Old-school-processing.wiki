@@ -99,6 +99,6 @@ To run over a set of micrographs in a directory:
 $ Signature/runSignature.py -t refs.img --apixMicro=2.15 --apixTemplate=4.3 --boxsize=200 --diam=600 --thresh=0.4 --mirror --all='*en.mrc'
 ```
 
-###Visualizing the resulting particle picks
+### Visualizing the resulting particle picks
 
 [[Using boxer, you can open the output *.box* file along with a given micrograph to assess the performance of signature.|https://github.com/temproconsulting/EM-processing-master/wiki/Boxer-manual-picking#viewing-particle-picks-using-boxer]] Typically, users will need to **change the threshold more than twice** in order to find a score threshold that picks real particles and doesn't pick aggregates or background carbon.
