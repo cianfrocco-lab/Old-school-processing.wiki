@@ -1,14 +1,14 @@
 [[Home]] > [[Extracting particles | Making a particle stack]] > [[Extracting particles outside of Relion]]
 
-##Extracting particles outside of Relion
+## Extracting particles outside of Relion
 
 The following program will make particle stacks that are **raw** (no CTF correction) or **phase-flipped** (CTF-correction). The phase flipped particle stack results from multiplying the micrograph by its own CTF, thus making all CTF values positive.
 
-1. [Usage] (https://github.com/temproconsulting/EM-processing-master/wiki/Making-a-particle-stack#usage)
-1. [Input options] (https://github.com/temproconsulting/EM-processing-master/wiki/Making-a-particle-stack#input-options)
-1. [Making a raw particle stack] (https://github.com/temproconsulting/EM-processing-master/wiki/Making-a-particle-stack#making-a-raw-particle-stack)
-  * [[Extracting from tilt mates|https://github.com/temproconsulting/EM-processing-master/wiki/Extracting-particles-outside-of-Relion#extracting-from-tilt-mates]]
-1. [Making a phase-flipped particle stack] (https://github.com/temproconsulting/EM-processing-master/wiki/Making-a-particle-stack#making-a-phase-flipped-particle-stack)
+1. [Usage] (https://github.com/cianfrocco-lab/Old-school-processing/wiki/Making-a-particle-stack#usage)
+1. [Input options] (https://github.com/cianfrocco-lab/Old-school-processing/wiki/Making-a-particle-stack#input-options)
+1. [Making a raw particle stack] (https://github.com/cianfrocco-lab/Old-school-processing/wiki/Making-a-particle-stack#making-a-raw-particle-stack)
+  * [[Extracting from tilt mates|https://github.com/cianfrocco-lab/Old-school-processing/wiki/Extracting-particles-outside-of-Relion#extracting-from-tilt-mates]]
+1. [Making a phase-flipped particle stack] (https://github.com/cianfrocco-lab/Old-school-processing/wiki/Making-a-particle-stack#making-a-phase-flipped-particle-stack)
 
 ###Usage
 The input options will be shown if you run the program without any inputs: 
@@ -56,15 +56,15 @@ Sometimes it is advantageous to box micrographs that have already been binned by
 
 During particle picking in boxer, there will be a box size that you use during picking. By default, the stack making program will use this box size as the final box size for the extracted particle stack. If you would like a different box size, you can specify '--box=200' to set the output box size to 200 pixels.
 
-#####Inverting the contrast
+##### Inverting the contrast
 
 If the micrographs are from cryo-EM imaging, you will need to invert the contrast because almost all EM image analysis software uses 'white' particles on a 'black' background. This can be specified '--invert' when making the stack.
 
-#####Include _all_ particles
+##### Include _all_ particles
 
 By default, the boxing program will exclude any particle where the box goes outside of the image boundary. Sometimes, you don't want the program to automatically exclude these particles. For instance, if you are manually making particle stacks for tilt pairs, you need to keep track of every particle tilt pair, so you don't want any removed without removing it from both. Since this program is not advanced enough to remove particles from tilt mates, there is an option '--noinsideonly' that will export a particle stack with _all_ particles, even if the window goes over the image boundary. 
 
-#####Extracting from tilt mates
+##### Extracting from tilt mates
 
 For tilted datasets, you will need to provide CTFTILT output files ([[calculated by estimateCTF_CTFTILT.py|https://github.com/temproconsulting/EM-processing-master/wiki/Estimating-the-CTF#running-ctftilt-on-tilted-micrographs]]) for the untilted and tilted micrographs. These input text files will be provided instead of the '*.mrc' input. 
 
