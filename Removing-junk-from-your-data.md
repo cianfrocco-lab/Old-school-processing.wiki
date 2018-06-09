@@ -1,6 +1,6 @@
 [[Home]] > [[2D classification]] > [[Removing junk from your data]]
 
-##Removing junk from your data
+## Removing junk from your data
 
 When users start to collect large datasets, automated particle picking becomes an effective way to save time while also picking almost all of the particles in your images. 
 
@@ -18,7 +18,7 @@ These features will be picked by the automated picking program, so you will have
   * [[Record bad classes & remove bad particles|https://github.com/temproconsulting/EM-processing-master/wiki/Removing-junk-from-your-data#record-bad-classes--remove-using-remove_bad_classespy]]
 * [[Removing bad particles using Relion|https://github.com/temproconsulting/EM-processing-master/wiki/Removing-junk-from-your-data#removing-bad-particle-using-relion]]
 
-###General principle
+### General principle
 
 The general approach to remove 'junk' is to classify your data into a large number of classes, and then to discard any classes that don't look protein. 
 
@@ -30,9 +30,9 @@ For instance, in this publication the authors show that initial 2D classificatio
 
 So, the authors **discarded these 'bad' particles** and then continued analysis with a 'cleaned up' dataset.
 
-###Running a single round of Auto_Align.py & removing bad particles
+### Running a single round of Auto_Align.py & removing bad particles
 
-####Running a single round of Auto_Align.py
+#### Running a single round of Auto_Align.py
 
 The best way to sort 'junk' out of your particle stack is to perform _just_ classification without subsequent rotational alignment. This is because the iterative comparison of 'junk' class averages to the data will invetiable begin to mix together 'junk' particles with 'good' particles. Therefore, all we need to do is to run _Auto_Align.py_ for the first step (calculating class averages), and then exit from the routine. 
 
@@ -48,7 +48,7 @@ You will also need to provide [[all input options|https://github.com/temproconsu
 
 **NOTE:** While you would filter & mask your data for normal 2D classification, for sorting junk it is not advised because we want to classify particles based upon their entire dimensions. 
 
-####Record bad classes & remove using remove_bad_classes.py
+#### Record bad classes & remove using remove_bad_classes.py
 
 Now that you have finished running a single round of classification using _Auto_Align.py_, you will need to inspect the class averages to determine which averages are made up of particles that you do NOT want to include in subsequent processing steps. 
 
@@ -94,7 +94,7 @@ By providing this script with the text file containing the 'bad' classes, in add
 
 This will output a new stack of particles named _stack2_norm_sel_select.img_.
 
-###Removing bad particle using Relion
+### Removing bad particle using Relion
 
 First, run [[2D classification with Relion|https://github.com/temproconsulting/EM-processing-master/wiki/Relion-2D-classification-%28Maximum-likelihood%29]], asking for 200 - 250 classes. 
 
