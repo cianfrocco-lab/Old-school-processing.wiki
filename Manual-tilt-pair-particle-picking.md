@@ -1,6 +1,6 @@
 [[Home]] > [[Manual tilt pair particle picking]]
 
-##Manual tilt pair particle picking using EMAN2
+## Manual tilt pair particle picking using EMAN2
 
 You'll use _e2RCTboxer.py_ (part of the EMAN2 package) to pick tilt mates. It simply takes the untilted and tilted images as inputs, along with the box size desired for picking:
 
