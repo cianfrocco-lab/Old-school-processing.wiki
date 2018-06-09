@@ -1,4 +1,4 @@
-[[Home]] > [[Extracting particles | Making a particle stack]] > [[Extracting particles outside of Relion]]
+[[Home]] > [[Extracting particles outside of Relion]]
 
 ## Extracting particles outside of Relion
 
