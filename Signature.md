@@ -1,13 +1,13 @@
 [[Home]] > [[Picking particles| Manual-particle-picking]] > [[Automatic picking using Signature|Signature]]
 
-##Automatic particle picking using Signature
+## Automatic particle picking using Signature
 
-* [[Background information|https://github.com/temproconsulting/EM-processing-master/wiki/Signature#background-information]]
-* [[Using runSignature.py:|https://github.com/temproconsulting/EM-processing-master/wiki/Signature#using-runsignaturepy]]
- * [[Running on a single micrograph or set of micrographs|https://github.com/temproconsulting/EM-processing-master/wiki/Signature#run-on-single-micrograph-or-group-of-micrographs]]
- * [[Inputs|https://github.com/temproconsulting/EM-processing-master/wiki/Signature#input-specifications]]
- * [[Output|https://github.com/temproconsulting/EM-processing-master/wiki/Signature#output]]
-* [[Visualizing the resulting particle picks|https://github.com/temproconsulting/EM-processing-master/wiki/Signature#visualizing-the-resulting-particle-picks]]
+* [[Background information|https://github.com/cianfrocco-lab/Old-school-processing/wiki/Signature#background-information]]
+* [[Using runSignature.py:|https://github.com/cianfrocco-lab/Old-school-processing/wiki/Signature#using-runsignaturepy]]
+ * [[Running on a single micrograph or set of micrographs|https://github.com/cianfrocco-lab/Old-school-processing/wiki/Signature#run-on-single-micrograph-or-group-of-micrographs]]
+ * [[Inputs|https://github.com/cianfrocco-lab/Old-school-processing/wiki/Signature#input-specifications]]
+ * [[Output|https://github.com/cianfrocco-lab/Old-school-processing/wiki/Signature#output]]
+* [[Visualizing the resulting particle picks|https://github.com/cianfrocco-lab/Old-school-processing/wiki/Signature#visualizing-the-resulting-particle-picks]]
 
 ### Background information
 
