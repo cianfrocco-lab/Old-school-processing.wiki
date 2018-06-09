@@ -1,1 +1,1 @@
-[[Home]] | [[Getting started]] | [Image display](https://github.com/temproconsulting/Manual-processing/wiki/Opening-particle-stacks-and-images) | [Particle picking] (https://github.com/temproconsulting/Manual-processing/wiki/Manual-particle-picking) | [CTF estimation] (https://github.com/temproconsulting/Manual-processing/wiki/Estimating-the-CTF) | [[Creating stacks|https://github.com/temproconsulting/EM-processing/wiki/Making-a-particle-stack]]    | [[2D classification]]             | [[3D classification & refinement]]         | [[Analysis]] | &copy;
+[[Home]]
