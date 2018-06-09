@@ -1,4 +1,4 @@
-[[Home]] > [[3D classification & refinement]] > [[RCT OTR overall workflow|RCT-OTR-overall-workflow]]
+[[Home]] > [[RCT OTR overall workflow|RCT-OTR-overall-workflow]]
 
 ### Why do we have to calculate *ab initio* models for new macromolecular samples?
  
