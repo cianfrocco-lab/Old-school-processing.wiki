@@ -14,8 +14,8 @@ In order to calculate a new 3D model, you will take advantage of particle tilt m
   * For good quality 3D RCT/OTR volumes, you will need _at least_ 2,000-6,000 particle tilt pairs
   * You will want to collect the tilted image at the highest tilt allowed by your stage. This typically ends up being 45 degrees and higher.
 2. **Picking particles**
-  * [[Manual or semi-automated particle picking options are listed here|https://github.com/temproconsulting/EM-processing-master/wiki/Manual-particle-picking]]
-  * Ultimately, you will need to have two sets of _.box_ coordinate files for both tilted and untilted micrographs, where there is exact correspondence between each particle on the tilt pair of micrographs. The output from [[ApTiltPicker|https://github.com/temproconsulting/EM-processing-master/wiki/Semi-automated-tilt-pair-particle-picking]] will provide you with the necessary _.box_ files needed for particle extraction. 
+  * [[Manual or semi-automated particle picking options are listed here|https://github.com/cianfrocco-lab/Old-school-processing/wiki/Manual-vs.-automatic-particle-picking]]
+  * Ultimately, you will need to have two sets of _.box_ coordinate files for both tilted and untilted micrographs, where there is exact correspondence between each particle on the tilt pair of micrographs. The output from [[ApTiltPicker|https://github.com/cianfrocco-lab/Old-school-processing/wiki/Semi-automated-tilt-pair-particle-picking]] will provide you with the necessary _.box_ files needed for particle extraction. 
 3. [[Estimating CTF & tilt angle of tilted micrographs|Estimating-the-CTF#running-ctftilt-on-tilted-micrographs]]
   * The tilt axis & tilt angle of the tilted micrograph is required for performing the 3D reconstruction using the tilted particles.
 4. [[Extracting tilt mate particle stacks|https://github.com/temproconsulting/EM-processing-master/wiki/Extracting-particles-outside-of-Relion#extracting-from-tilt-mates]]
