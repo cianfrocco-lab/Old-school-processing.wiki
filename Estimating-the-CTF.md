@@ -1,17 +1,17 @@
 [[Home]] > [[Estimating the CTF]]
 
-##Estimating the CTF
+## Estimating the CTF
 
 * [[Estimating the CTF within untilted EM micrographs|https://github.com/temproconsulting/EM-processing-master/wiki/Estimating-the-CTF#estimating-the-ctf-within-untilted-em-micrographs ]]
 * [[Running CTFTILT on tilted micrographs|https://github.com/temproconsulting/EM-processing-master/wiki/Estimating-the-CTF#running-ctftilt-on-tilted-micrographs]]
 
-###Estimating the CTF within untilted EM micrographs
+### Estimating the CTF within untilted EM micrographs
 
 In order to correct for the CTF-induced information modulations that are introduced by defocusing your image in the TEM, **we need to first estimate the CTF for each micrograph**. If you'd like to learn more about the CTF (Contrast Transfer Function), make sure to check out [[Grant Jensen's cryo-EM course|http://cryo-em-course.caltech.edu/cryoem_welcome]]. ([[CTF lecture linked here|https://www.youtube.com/watch?v=mPynoF2j6zc&index=23&list=PL8_xPU5epJdctoHdQjpfHmd_z9WvGxK8-]])
 
 The following python program will run [[CTFFIND3|http://grigoriefflab.janelia.org/ctf]] on each of your EM micrographs and write a single output text file with all of the measured defocus values for all micrographs.
 
-[[Similar to all programs provided|Python-programs-&-the-command-line-interface]] by **TEM | pro**, this is a python program that takes command line options. To see the input options required, just execute the program without any input options:
+This is a python program that takes command line options. To see the input options required, just execute the program without any input options:
 
 <pre>$ EM-processing/Estimating_CTF/estimateCTF_CTFFIND3.py
 Usage: estimateCTF_CTFFIND3.py --input=<micros> --apix=<pixelSize> --mag=<magnification> --cs=<cs>
@@ -29,9 +29,9 @@ Options:
                        Relion for particle extraction
   -d                   debug</pre>
 
-####Inputs
+#### Inputs
 
-#####--input='/wildcard/*.mrc'
+##### --input='/wildcard/*.mrc'
 
 The input micrographs need to be in **.mrc format** ([[Read more about formats here|Converting-between-file-types]]).
 
@@ -45,15 +45,15 @@ After running on all of the *.mrc* micrographs that you specify, and the program
 
 Beyond the wildcard information for the micrographs, CTFFIND3 requires microscope parameters in order to measure the defocus within each image. These options are specified along with the wildcard so that the program can analysis your EM micrographs.
 
-#####--relionoutput
+##### --relionoutput
 
 Flag to output Relion-compatible CTF information files. See below for a description of Relion-compatible output files.
 
-####Output
+#### Output
 
 This program will output a single text file *ctf_param.txt*, where each micrograph name will be listed alongside the estimated defocus in X and Y dimensions, along with the angle of astigmatism.
 
-#####Output Relion-compatible CTF info files
+##### Output Relion-compatible CTF info files
 
 If you are going to extract your particles using Relion and then perform CTF-correction within Relion, then you will need to make sure to output Relion-compatible CTF information files. By specifying *--relionoutput*, you will have the *ctf_param.txt* file output, in addition to:
 * *all_micrographs.star* - A Relion-formatted text file that contains CTF information for each micrograph in your dataset
@@ -64,7 +64,7 @@ If you are going to extract your particles using Relion and then perform CTF-cor
 By default this program will include Relion-specific paths for the micrograph folder as 'Micrographs'. This means that when processing your data using Relion, you need to put the .mrc micrographs, CTF estimation, and .box files into a directory named 'Micrographs.'
 
 
-###Running CTFTILT on tilted micrographs
+### Running CTFTILT on tilted micrographs
 
 Similar to using CTFFIND3, CTFTILT is a program that simultaneously measures the defocus of a given image AND its tilt angle. This is required for RCT/OTR 3D volume calculations, so this routine is required for all *ab initio* analyses.
 
