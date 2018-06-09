@@ -1,6 +1,6 @@
 [[Home]] > [[Using Relion for data processing]] 
 
-##Workflow for analyzing EM data in Relion
+## Workflow for analyzing EM data in Relion
 
 > Relion is a power program that can provide users with particle picking, CTF estimation, and analysis tools. 
 
@@ -13,7 +13,7 @@ Class3D       Particles
 
 Therefore, as the first step in processing, make sure to **copy all of your micrograph** files into the _Micrographs_ folder. 
 
-###Relion workflow 
+### Relion workflow 
 
 1. Copy all of your micrograph files into the _Micrographs_ folder. 
 1. Picking particles for Relion
