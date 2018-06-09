@@ -84,6 +84,6 @@ To make a raw particle stack, you just need the path to the micrographs and the 
 
 ### Making a phase-flipped particle stack
 
-To make a phase-flipped particle stack, you just need the output file from [CTF estimation] (https://github.com/cianfrocco-lab/Old-school-processing/wiki/Estimating-the-CTF) along with the path to the micrographs and the box files. In the example below, the binning size for picking particles was 4, so that was specified on the command line:
+To make a phase-flipped particle stack, you just need the output file from [[CTF estimation | https://github.com/cianfrocco-lab/Old-school-processing/wiki/Estimating-the-CTF]] along with the path to the micrographs and the box files. In the example below, the binning size for picking particles was 4, so that was specified on the command line:
 
 <pre>$ EM-processing/makeStack.py --micros=/path/to/micros/ --box=/path/to/boxes/ -o outputStack.img --bin=4 --ctf=ctf_params.txt</pre>
