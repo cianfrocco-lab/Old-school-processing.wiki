@@ -1,4 +1,4 @@
-[[Home]] > [[3D classification & refinement]] > [[RCT OTR overall workflow|RCT-OTR-overall-workflow]] > [[Filtering, thresholding, masking 3D models]]
+[[Home]] > [[RCT OTR overall workflow|RCT-OTR-overall-workflow]] > [[Filtering, thresholding, masking 3D models]]
 
 ##Filtering, thresholding, masking 3D models
 
