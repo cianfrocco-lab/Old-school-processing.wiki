@@ -23,41 +23,6 @@ Scroll down to see an extensive list of possible conversions that you will encou
 **XMIPP**
 * XMIPP reads the same images as SPIDER, except it **does NOT read particle stacks**. For particle stacks, you must create a folder containing all individual images that would be within a single stack.
 
-### Imagic conversions 
-
-[Imagic (.img/.hed)  --> SPIDER (.spi)] (https://github.com/temproconsulting/EM-processing/wiki/Converting-between-file-types#imagic-stack-imghed-to-spider-stack-spi)
-
-[Imagic (.img/.hed)  --> Xmipp/Relion] (https://github.com/temproconsulting/EM-processing/wiki/Converting-between-file-types#imagicspider-stack-to-xmipprelion) 
-
-[Imagic (.img/.hed)  --> EMAN2/Sparx (.hdf)] (https://github.com/temproconsulting/EM-processing/wiki/Converting-between-file-types#imagicspider-to-eman2sparx-hdf)
-
-[Imagic (.img/.hed)  --> FREALIGN] (https://github.com/temproconsulting/EM-processing/wiki/Converting-between-file-types#conversions-to-frealign) 
-
-### SPIDER conversions
-
-[SPIDER (.spi)       --> Imagic (.img/.hed)] (https://github.com/temproconsulting/EM-processing/wiki/Converting-between-file-types#spider-spi-stack-to-imagic-stack-imghed)
-
-[SPIDER (.spi)       --> Xmipp/Relion] (https://github.com/temproconsulting/EM-processing/wiki/Converting-between-file-types#imagicspider-stack-to-xmipprelion)
-
-[SPIDER (.spi)       --> EMAN2/Sparx (.hdf)] (https://github.com/temproconsulting/EM-processing/wiki/Converting-between-file-types#imagicspider-to-eman2sparx-hdf)
-
-[SPIDER (.spi)       --> FREALIGN] (https://github.com/temproconsulting/EM-processing/wiki/Converting-between-file-types#conversions-to-frealign)
-
-### Relion/Xmipp conversions
-
-[Relion/Xmipp        --> SPIDER (.spi)] (https://github.com/temproconsulting/EM-processing/wiki/Converting-between-file-types#xmipprelion-to-spider) 
-
-[Relion/Xmipp        --> SPIDER (.spi)](https://github.com/temproconsulting/EM-processing/wiki/Converting-between-file-types#xmipprelion-to-spider) --> [Imagic (.img/.hed)] (https://github.com/temproconsulting/General-use/wiki/Converting-between-file-types#spider-spi-stack-to-imagic-stack-imghed)
-
-[Relion/Xmipp        --> SPIDER (.spi)](https://github.com/temproconsulting/EM-processing/wiki/Converting-between-file-types#xmipprelion-to-spider) --> [EMAN2/Sparx (.hdf)] (https://github.com/temproconsulting/General-use/wiki/Converting-between-file-types#imagicspider-to-eman2sparx-hdf)
-
-[Relion/Xmipp        -->  FREALIGN] (https://github.com/temproconsulting/EM-processing/wiki/Converting-between-file-types#conversions-to-frealign)
-
-### Gatan format to .mrc
-
-[.dm3 --> .mrc] (https://github.com/temproconsulting/EM-processing/wiki/Converting-between-file-types#dm3-to-mrc)
-
-
 ***
 
 ***
