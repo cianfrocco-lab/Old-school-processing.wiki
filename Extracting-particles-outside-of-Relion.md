@@ -4,13 +4,13 @@
 
 The following program will make particle stacks that are **raw** (no CTF correction) or **phase-flipped** (CTF-correction). The phase flipped particle stack results from multiplying the micrograph by its own CTF, thus making all CTF values positive.
 
-1. [[Usage] |https://github.com/cianfrocco-lab/Old-school-processing/wiki/Making-a-particle-stack#usage]
-1. [Input options] (https://github.com/cianfrocco-lab/Old-school-processing/wiki/Making-a-particle-stack#input-options)
-1. [Making a raw particle stack] (https://github.com/cianfrocco-lab/Old-school-processing/wiki/Making-a-particle-stack#making-a-raw-particle-stack)
+1. [[Usage |https://github.com/cianfrocco-lab/Old-school-processing/wiki/Making-a-particle-stack#usage]]
+1. [[Input options | https://github.com/cianfrocco-lab/Old-school-processing/wiki/Making-a-particle-stack#input-options]]
+1. [[Making a raw particle stack | https://github.com/cianfrocco-lab/Old-school-processing/wiki/Making-a-particle-stack#making-a-raw-particle-stack]]
   * [[Extracting from tilt mates|https://github.com/cianfrocco-lab/Old-school-processing/wiki/Extracting-particles-outside-of-Relion#extracting-from-tilt-mates]]
-1. [Making a phase-flipped particle stack] (https://github.com/cianfrocco-lab/Old-school-processing/wiki/Making-a-particle-stack#making-a-phase-flipped-particle-stack)
+1. [[Making a phase-flipped particle stack | https://github.com/cianfrocco-lab/Old-school-processing/wiki/Making-a-particle-stack#making-a-phase-flipped-particle-stack]]
 
-###Usage
+### Usage
 The input options will be shown if you run the program without any inputs: 
 <pre>$ EM-processing/makeStack.py 
 Usage: makeStack.py --micros=<micrographs> --box=<boxfiles> -o <output stack name.img> 
@@ -66,7 +66,7 @@ By default, the boxing program will exclude any particle where the box goes outs
 
 ##### Extracting from tilt mates
 
-For tilted datasets, you will need to provide CTFTILT output files ([[calculated by estimateCTF_CTFTILT.py|https://github.com/temproconsulting/EM-processing-master/wiki/Estimating-the-CTF#running-ctftilt-on-tilted-micrographs]]) for the untilted and tilted micrographs. These input text files will be provided instead of the '*.mrc' input. 
+For tilted datasets, you will need to provide CTFTILT output files ([[calculated by estimateCTF_CTFTILT.py|https://github.com/cianfrocco-lab/Old-school-processing/wiki/Estimating-the-CTF#running-ctftilt-on-tilted-micrographs]]) for the untilted and tilted micrographs. These input text files will be provided instead of the '*.mrc' input. 
 
 Example command:
 <pre>$ EM-processing-master/makeStack.py  -o stack1 --bin=1 --boxsize=128 --binstack=2 --untilt=ctftilt_param_untilt.txt --tilt=ctftilt_param_tilt.txt --noinsideonly</pre>
@@ -84,6 +84,6 @@ To make a raw particle stack, you just need the path to the micrographs and the 
 
 ### Making a phase-flipped particle stack
 
-To make a phase-flipped particle stack, you just need the output file from [CTF estimation] (https://github.com/temproconsulting/Manual-processing/wiki/Estimating-the-CTF) along with the path to the micrographs and the box files. In the example below, the binning size for picking particles was 4, so that was specified on the command line:
+To make a phase-flipped particle stack, you just need the output file from [CTF estimation] (https://github.com/cianfrocco-lab/Old-school-processing/wiki/Estimating-the-CTF) along with the path to the micrographs and the box files. In the example below, the binning size for picking particles was 4, so that was specified on the command line:
 
 <pre>$ EM-processing/makeStack.py --micros=/path/to/micros/ --box=/path/to/boxes/ -o outputStack.img --bin=4 --ctf=ctf_params.txt</pre>
