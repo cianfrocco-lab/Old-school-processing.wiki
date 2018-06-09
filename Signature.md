@@ -1,4 +1,4 @@
-[[Home]] > [[Picking particles| Manual-particle-picking]] > [[Automatic picking using Signature|Signature]]
+[[Home]] > [[Automatic picking using Signature|Signature]]
 
 ## Automatic particle picking using Signature
 
