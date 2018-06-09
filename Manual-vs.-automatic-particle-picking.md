@@ -1,4 +1,4 @@
-[[Home]] > [[Picking particles| Manual-particle-picking]] > [[Manual vs. automatic particle picking]]
+[[Home]] > [[Manual vs. automatic particle picking]]
 
 ## Manual vs. automatic particle picking
 
