@@ -4,12 +4,12 @@
 
 By wrapping the neural network-based algorithm into a python script, **TEM | pro** offers a single python command that will perform the iterative analysis for you. 
 
-1. [[Preparing the single particles|https://github.com/temproconsulting/EM-processing-master/wiki/Auto-Align-(Neural-network)#preparing-the-single-particles]]
-1. [[Running Auto_Align.py|https://github.com/temproconsulting/EM-processing-master/wiki/Auto-Align-(Neural-network)#running-auto_alignpy-1]] 
-1. [[Input options for Auto_Align.py|https://github.com/temproconsulting/EM-processing-master/wiki/Auto-Align-(Neural-network)#input-options-for-auto_align]] 
-1. [[Outputs|https://github.com/temproconsulting/EM-processing-master/wiki/Auto-Align-(Neural-network)#outputs]]
+1. [[Preparing the single particles|https://github.com/cianfrocco-lab/Old-school-processing/wiki/Auto-Align-(Neural-network)#preparing-the-single-particles]]
+1. [[Running Auto_Align.py|https://github.com/cianfrocco-lab/Old-school-processing/wiki/Auto-Align-(Neural-network)#running-auto_alignpy-1]] 
+1. [[Input options for Auto_Align.py|https://github.com/cianfrocco-lab/Old-school-processing/wiki/Auto-Align-(Neural-network)#input-options-for-auto_align]] 
+1. [[Outputs|https://github.com/cianfrocco-lab/Old-school-processing/wiki/Auto-Align-(Neural-network)#outputs]]
  
-####Preparing the single particles
+#### Preparing the single particles
 
 In general, it is better to go from a wide number of references (**~10 particles / class**) to (**100-200 particles / class**) over the course of 8 - 9 iterations. This casts a wide-net to start, but since there are ~10 particles / class, there should be some underlying signal that has been enriched. 
 
@@ -24,7 +24,7 @@ Example command to prepare your particle stack:
 * _lp=15_ - low pass filter (Angstroms)
 * _mask=60_ - circular mask applied to particles (pixel radius)
 
-####Running _Auto_Align.py_
+#### Running _Auto_Align.py_
 
 To run _Auto_Align.py_, you can see all of the input options by running it without any commands:
 
@@ -73,7 +73,7 @@ If **_--spider_** is specified, you need to specify the radius you wanted search
 
 **--nomirrors** Include this option to NOT check mirrors during alignment. This option is only important during 2D alignment for RCT / OTR volume calculation.
 
-####Outputs
+#### Outputs
 
 Into the output folder specified above (e.g. 'first_align'), this program will output a series of folders named in order up until the final number of iterations specified by the user (e.g. 10): 
 
@@ -84,7 +84,7 @@ first_align/auto_iteration_10</pre>
 
 Into each auto_iteration folder, there will be the following outputs. 
 
-#####Class averages
+##### Class averages
 
 These are 2D stacks of class averages calculated for a given iteration. They are named: 
 
@@ -92,7 +92,7 @@ These are 2D stacks of class averages calculated for a given iteration. They are
 ...
 first_align/auto_iteration_10/classsums10_avg.img/hed</pre>
 
-#####Particle membership per class
+##### Particle membership per class
 
 To help you determine which particle went to which class for a given iteration, there are text files numbered according to the class average number, and they contain lists of particle numbers to indicate which particle went into which class: 
 
@@ -100,7 +100,7 @@ To help you determine which particle went to which class for a given iteration, 
 ...
 first_align/auto_iteration_1/classsums1_class_0200.spi</pre>
 
-#####References used for alignment
+##### References used for alignment
 
 For each set of class averages, there are also filtered, aligned class averages for each iteration that were used to align all single particles: 
 
