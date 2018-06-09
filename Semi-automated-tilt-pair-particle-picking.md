@@ -43,7 +43,7 @@ Options:
   --Text=STRING  Tilted micrograph extension (e.g. '01', 't')
   --leginon      Flag if tilt mates came from leginon
   -d             debug
-  ```
+```
 
 Example command: 
 ```$ EM-processing/Picking_Particles/Tiltpicker/make_tilt_pair_file.py -p data/ -o data/rct_tiltpair.txt --Uext=049b --Text=048b```
