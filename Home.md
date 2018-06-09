@@ -6,7 +6,6 @@ The main menu will direct you to specific topics that will aid in data processin
 * [[Best practices in processing EM data]]
 * [[Particle picking guidelines|Particle-picking-guidelines]]
 * [[Converting between file types]]
-* [[Manipulating 3D models and particle stacks]]
 * [[Reference dictionary of EM data processing terminology]]
 
 ## Workflows 
