@@ -50,7 +50,8 @@ Example command:
 
 This creates a new text: 
 ```$ head data/rct_tiltpair.txt 
-data/rawu049b.mrc	data/rawu048b.mrc```
+data/rawu049b.mrc	data/rawu048b.mrc
+```
 
 NOTE: If you collected data using leginon, you must run the above command with the _--leginon_ flag. 
 
@@ -62,7 +63,7 @@ If you were running an older version of leginon (pre 3.0) to collect your tilt d
 1. Run script and specify output text file:
 <pre>$ make_tiltpair_file_OldLeginon.py [outputfilename].txt</pre>
 
-###3 . Run ApTiltPicker_import.py over your dataset
+### 3 . Run ApTiltPicker_import.py over your dataset
 To loop over all micrographs listed in the newly created text file, you can run the command ***runApTiltPicker_import.py***. 
 
 #### Input options:
@@ -82,10 +83,11 @@ Options:
   --output=STRING  OPTIONAL: If extracting particles, specify output base name
                    of stacks (Default=output_stack).
   -d               debug
-  ```
+```
 
 Example command: 
-```$ EM-processing/Picking_Particles/Tiltpicker/runApTiltPicker_import.py --micros=data/rct_tiltpair.txt --binning=2 --microdims=1600 --box=80 --extract --output=data/raw_stack```
+```$ EM-processing/Picking_Particles/Tiltpicker/runApTiltPicker_import.py --micros=data/rct_tiltpair.txt --binning=2 --microdims=1600 --box=80 --extract --output=data/raw_stack
+```
 
 Output box files with aligned, matched coordinates: 
 * data/raw049b_tiltPicked.box
