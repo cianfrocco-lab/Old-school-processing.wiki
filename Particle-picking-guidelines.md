@@ -4,7 +4,7 @@
 
 The power of EM lies within the fact that you will *see* your sample on your grid no matter if the sample is well preserved OR falling apart. This means that you need to have a discerning eye in order to make sure you are picking **real particles**, and not simply noise/aggregates/degraded molecules. 
 
-**TEM | pro's** checklist for imaging a new sample:
+Checklist for imaging a new sample:
 * Does the diameter of the single particle agree with expected dimensions? 
 * Is the sample fully embedded in stain? 
 * Is there a predominant species on the grid? Is the grid homogeneous? 
