@@ -4,7 +4,7 @@
 
 The following program will make particle stacks that are **raw** (no CTF correction) or **phase-flipped** (CTF-correction). The phase flipped particle stack results from multiplying the micrograph by its own CTF, thus making all CTF values positive.
 
-1. [Usage] (https://github.com/cianfrocco-lab/Old-school-processing/wiki/Making-a-particle-stack#usage)
+1. [[Usage] |https://github.com/cianfrocco-lab/Old-school-processing/wiki/Making-a-particle-stack#usage]
 1. [Input options] (https://github.com/cianfrocco-lab/Old-school-processing/wiki/Making-a-particle-stack#input-options)
 1. [Making a raw particle stack] (https://github.com/cianfrocco-lab/Old-school-processing/wiki/Making-a-particle-stack#making-a-raw-particle-stack)
   * [[Extracting from tilt mates|https://github.com/cianfrocco-lab/Old-school-processing/wiki/Extracting-particles-outside-of-Relion#extracting-from-tilt-mates]]
