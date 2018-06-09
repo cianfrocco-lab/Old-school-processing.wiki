@@ -8,7 +8,7 @@ The following program will make particle stacks that are **raw** (no CTF correct
 1. [[Input options | https://github.com/cianfrocco-lab/Old-school-processing/wiki/Making-a-particle-stack#input-options]]
 1. [[Making a raw particle stack | https://github.com/cianfrocco-lab/Old-school-processing/wiki/Making-a-particle-stack#making-a-raw-particle-stack]]
   * [[Extracting from tilt mates|https://github.com/cianfrocco-lab/Old-school-processing/wiki/Extracting-particles-outside-of-Relion#extracting-from-tilt-mates]]
-1. [[Making a phase-flipped particle stack | https://github.com/cianfrocco-lab/Old-school-processing/wiki/Making-a-particle-stack#making-a-phase-flipped-particle-stack]]
+  * [[Making a phase-flipped particle stack | https://github.com/cianfrocco-lab/Old-school-processing/wiki/Making-a-particle-stack#making-a-phase-flipped-particle-stack]]
 
 ### Usage
 The input options will be shown if you run the program without any inputs: 
