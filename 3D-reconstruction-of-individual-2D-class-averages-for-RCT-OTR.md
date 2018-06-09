@@ -1,6 +1,6 @@
-[[Home]] > [[3D classification & refinement]] > [[RCT OTR overall workflow|RCT-OTR-overall-workflow]] > [[3D reconstruction of individual 2D class averages| 3D reconstruction of individual 2D class averages for RCT OTR]]
+[[Home]] > [[RCT OTR overall workflow|RCT-OTR-overall-workflow]] > [[3D reconstruction of individual 2D class averages| 3D reconstruction of individual 2D class averages for RCT OTR]]
 
-##3D reconstruction of individual 2D class averages
+## 3D reconstruction of individual 2D class averages
 
 Now that you have run _Auto_Align.py_ on your untilted particle stack, you should have class averages that look like you were expecting: the protein structure in the class average should look even and smooth, maybe even displaying subdomain features.
 
@@ -67,7 +67,7 @@ Options:
 
 <pre>$ EM-processing-master/2D-classification/calculate_RCT_vols_from_AutoAlign.py  --stack=stack2_tilted_dc2_xnorm_sel.img --untiltinfo=ctftilt_untilt.txt --tiltinfo=ctftilt_tilt.txt --selfile=align1/auto_iteration_8/rct_classes1.txt --autoalignfolder=lign1/auto_iteration_8/ --output=lign1/auto_iteration_8/rct_classes1_vols/ --angle=55 --apix=2.48 --lptilt=25 --hptilt=500 --radius=40</pre>
 
-###Outputs
+### Outputs
 
 This script will make a new directory (as specified by the _--output_ option), into which it will put all of the RCT data. 
 
@@ -80,7 +80,7 @@ For each RCT volume calculated, there will be a folder labeled with the class nu
 
 * _vol00?.spi_ - Backprojected 3D RCT structure (unfiltered)
 * _vol00?_fq.spi_ - Filtered, backprojected 3D RCT structure
-* _vol00?_dres.spi_ - Resolution file that can be visualized using gnuplot ([[see here for more info|https://github.com/temproconsulting/EM-processing-master/wiki/Spider-3D-refinement#plotting-fsc-curves]])
+* _vol00?_dres.spi_ - Resolution file that can be visualized using gnuplot ([[see here for more info|https://github.com/cianfrocco-lab/Old-school-processing/wiki/Spider-3D-refinement#plotting-fsc-curves]])
 * _vol00?_fq_proj.spi_ - Projections of the filtered 3D model ONLY along specific euler angles. Will contain some black particle positions.
 * _vol100?.spi_ - Half volume of backprojected 3D volume using for FSC volume calculation
 * _vol200?.spi_ - Half volume of backprojected 3D volume using for FSC volume calculation
