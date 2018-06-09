@@ -1,4 +1,4 @@
-[[Home]] > [[Picking particles| Manual-particle-picking]] > [[Manual tilt pair particle picking]]
+[[Home]] > [[Manual tilt pair particle picking]]
 
 ##Manual tilt pair particle picking using EMAN2
 
