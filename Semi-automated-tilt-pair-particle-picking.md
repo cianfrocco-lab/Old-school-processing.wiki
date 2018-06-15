@@ -44,7 +44,9 @@ Options:
 ```
 
 Example command: 
-```$ EM-processing/Picking_Particles/Tiltpicker/make_tilt_pair_file.py -p data/ -o data/rct_tiltpair.txt --Uext=049b --Text=048b```
+```
+$ EM-processing/Picking_Particles/Tiltpicker/make_tilt_pair_file.py -p data/ -o data/rct_tiltpair.txt --Uext=049b --Text=048b
+```
 
 This creates a new text: 
 ```$ head data/rct_tiltpair.txt 
